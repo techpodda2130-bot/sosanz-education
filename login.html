@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login | Sosanz Education Center</title>
+    <meta name="description"
+        content="Student Login Portal for Sosanz Education Center online classes, resources, and grades.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+    <div class="login-container">
+        <div class="login-logo">
+            <img src="logo.png" alt="Sosanz Education Center"
+                onerror="this.src='https://via.placeholder.com/150x50/1C3879/ffffff?text=SOSANZ+EDU'">
+        </div>
+        <h2>Welcome Back!</h2>
+        <p>Login to your student portal</p>
+
+        <form id="login-form" class="login-form">
+            <div class="login-input-group">
+                <label for="username">Admission Number / Email</label>
+                <input type="text" id="username" placeholder="E.g. SEC-2024-001" required>
+                <i class="fas fa-user"></i>
+            </div>
+
+            <div class="login-input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+                <i class="fas fa-lock"></i>
+            </div>
+
+            <div class="login-options">
+                <label
+                    style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-light); font-size: 0.9rem;">
+                    <input type="checkbox" style="width: auto; margin: 0;"> Remember me
+                </label>
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn-login">Sign In</button>
+        </form>
+
+        <div class="login-footer">
+            New Student? <a href="register.html">Register Here</a>
+        </div>
+    </div>
+
+    <!-- Firebase Compat Libraries -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
+
+    <!-- Custom Auth Script -->
+    <script src="auth.js"></script>
+</body>
+
+</html>

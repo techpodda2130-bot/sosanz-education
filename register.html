@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | Sosanz Education Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS Script -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body class="login-page">
+
+    <div class="login-container" style="max-width: 500px;">
+        <div class="login-logo">
+            <img src="logo.png" alt="Sosanz Education Center"
+                onerror="this.src='https://via.placeholder.com/150x50/1C3879/ffffff?text=SOSANZ+EDU'">
+        </div>
+        <h2>New Student Registration</h2>
+        <p>Join our physical classes today!</p>
+
+        <form id="register-form" class="login-form">
+            <div class="login-input-group">
+                <label for="reg-name">Student Full Name</label>
+                <input type="text" id="reg-name" placeholder="Enter full name" required>
+                <i class="fas fa-user-graduate"></i>
+            </div>
+
+            <div class="login-input-group">
+                <label for="reg-phone">Parent's Phone Number</label>
+                <input type="tel" id="reg-phone" placeholder="07X XXX XXXX" required>
+                <i class="fas fa-phone-alt"></i>
+            </div>
+
+            <div class="login-input-group">
+                <label for="reg-email">Email Address</label>
+                <input type="email" id="reg-email" placeholder="Enter email address" required>
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <div class="login-input-group">
+                <label for="reg-grade" style="margin-bottom: 5px;">Select Grade</label>
+                <select id="reg-grade" required
+                    style="width: 100%; padding: 14px 20px 14px 45px; border-radius: 12px; border: 2px solid #EEE; outline: none; font-family: var(--font-body); font-size: 1rem; color: var(--text-dark); background: #FAFAFA;">
+                    <option value="" disabled selected>Choose class grade</option>
+                    <option value="1">Grade 1</option>
+                    <option value="2">Grade 2</option>
+                    <option value="3">Grade 3</option>
+                    <option value="4">Grade 4</option>
+                    <option value="5">Grade 5</option>
+                </select>
+                <i class="fas fa-book"
+                    style="position: absolute; left: 18px; top: 40px; color: var(--text-light); font-size: 1.1rem;"></i>
+            </div>
+
+            <button type="submit" class="btn-login" style="margin-top: 15px;">Register Now</button>
+        </form>
+
+        <div class="login-footer">
+            Already have an account? <a href="index.html">Sign In Here</a>
+        </div>
+    </div>
+
+    <!-- Firebase Compat Libraries -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
+
+    <!-- Custom Auth Script -->
+    <script src="auth.js"></script>
+</body>
+
+</html>
